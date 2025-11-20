@@ -1,0 +1,34 @@
+.calculator{
+    height: 300px;
+    width: 400px;
+    background-color: brown;
+    padding: 10px;
+    border-radius: 10px;
+    
+    
+}
+.display-box{
+    width: 97%;
+    height:70%;
+    border-radius:5px;
+    background-color:whitesmoke;
+    border: 2px solid black;
+    font-size: x-large;
+    font-weight: bold;
+}
+#btn{
+    background-color: orangered;
+}
+
+input[type="button"]{
+    width: 95%;
+    height: 70%;
+    margin: 5px;
+    font-size: large;
+    border-radius: 5px;
+    font-weight: bold;
+}
+input[type="button"]:active{
+    background-color: darkorange;
+    cursor: pointer;
+}
